@@ -1,4 +1,4 @@
-# Hi, I'm asefAlzoubi 👋
+# Hi, I'm asefAlzoubi
 
 ### Frontend Developer | Vue.js & React.js
 
