@@ -8,17 +8,20 @@ I enjoy transforming ideas and requirements into clean, functional, and intuitiv
 
 ### 💻 Tech Stack
 
-- **Languages:** JavaScript, HTML5, CSS3
-- **Frameworks & Libraries:** Vue.js, React.js
-- **State Management:** Vuex
-- **UI & Styling:** Bootstrap, Responsive Design
-- **Tools:** Git, GitHub, VS Code
-- **API Integration:** REST APIs, Axios
+**Frontend Development**
+- Vue.js
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Bootstrap
 
-### 🚀 Currently Learning
-
-- Advanced React.js
-- Modern Frontend Development Practices
+**Tools & Technologies**
+- Git
+- GitHub
+- Visual Studio Code
+- Postman
+- Axios
 
 ### 🎯 Career Goal
 
