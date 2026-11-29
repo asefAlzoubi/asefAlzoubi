@@ -20,7 +20,6 @@ I enjoy transforming ideas and requirements into clean, functional, and intuitiv
 - Git
 - GitHub
 - Visual Studio Code
-- Postman
 - Axios
 
 ### 🎯 Career Goal
